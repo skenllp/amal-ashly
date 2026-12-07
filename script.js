@@ -34,7 +34,7 @@
     const txt = el.textContent; el.textContent = '';
     [...txt].forEach(c => { const s = document.createElement('span'); s.className = 'ch'; s.textContent = c; el.appendChild(s); });
   });
-  const heroHidden = '.hero__grace,.hero__amp,.hero__theme,.hero__date,.scroll-ind,.ch';
+  const heroHidden = '.hero__grace,.hero__amp,.scroll-ind,.ch';
   function resetHero() {
     if (!animate) return;
     gsap.set(heroHidden, { opacity: 0, y: 26 });
@@ -50,9 +50,7 @@
       .to('.hero__amp', { opacity: 1, y: 0, duration: 1 }, 0.95)
       .to('.hn:last-of-type .ch', { opacity: 1, y: 0, duration: 1.1, stagger: 0.06 }, 1.1)
       .to('.hero__line', { scaleX: 1, duration: 1.2, ease: 'power2.inOut' }, 1.9)
-      .to('.hero__theme', { opacity: 1, y: 0, duration: 1 }, 2.1)
-      .to('.hero__date', { opacity: 1, y: 0, duration: 1 }, 2.35)
-      .to('.scroll-ind', { opacity: 1, y: 0, duration: 1 }, 2.9);
+      .to('.scroll-ind', { opacity: 1, y: 0, duration: 1 }, 2.3);
   }
   resetHero();
   if (main) main.inert = true; // keyboard focus stays on the opening until it ends
