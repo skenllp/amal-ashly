@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amal &amp; Ashly | Wedding Invitation</title>
+<meta name="description" content="With the blessings of Almighty God, we invite you to celebrate the engagement of Amal and Ashly on 30 December 2026 and their wedding on 2 January 2027.">
+<meta name="theme-color" content="#F7F3EA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2722%27 fill=%27%23F7F3EA%27/%3E%3Cpath d=%27M45 18h10v22h20v10H55v32H45V50H25V40h20z%27 fill=%27%23D5BD91%27/%3E%3C/svg%3E">
+<link rel="canonical" href="https://amal-ashly.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://amal-ashly.vercel.app/">
+<meta property="og:title" content="Amal &amp; Ashly | Wedding Invitation">
+<meta property="og:description" content="With the blessings of Almighty God, we invite you to celebrate the engagement of Amal and Ashly on 30 December 2026 and their wedding on 2 January 2027.">
+<meta property="og:image" content="https://amal-ashly.vercel.app/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Amal &amp; Ashly, 2 January 2027">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Amal &amp; Ashly | Wedding Invitation">
+<meta name="twitter:description" content="Join us on 2 January 2027 as we begin our forever.">
+<meta name="twitter:image" content="https://amal-ashly.vercel.app/assets/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="assets/poster-opening.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<!-- 1. OPENING -->
+<div id="opening" class="opening" role="dialog" aria-modal="true" aria-label="Wedding invitation opening">
+  <video id="openingVideo" class="opening__video" src="assets/opening.mp4" poster="assets/poster-opening.jpg" muted playsinline preload="auto"></video>
+  <div id="openingOverlay" class="opening__overlay">
+    <p class="opening__mono" aria-hidden="true">A <span>&amp;</span> A</p>
+    <button id="openBtn" class="btn btn--light" type="button">Open Invitation</button>
+  </div>
+  <button id="skipBtn" class="opening__skip" type="button">Skip</button>
+</div>
+
+<button id="musicBtn" class="music" type="button" aria-label="Play music" aria-pressed="false" hidden>♪</button>
+<audio id="bgMusic" loop preload="none"></audio>
+
+<main id="top" tabindex="-1">
+
+<!-- 2. HERO -->
+<section class="hero" id="hero" aria-label="Welcome">
+  <div class="hero__bg" aria-hidden="true">
+    <img class="hero__fill" src="assets/hero-bible.webp" alt="" decoding="async">
+    <picture>
+      <source srcset="assets/hero-bible.webp" type="image/webp">
+      <img class="hero__img" src="assets/hero-bible.png" alt="" width="941" height="1672" fetchpriority="high">
+    </picture>
+  </div>
+  <div class="hero__content">
+    <p class="hero__grace">With God’s Grace</p>
+    <h1 class="hero__names" aria-label="Amal and Ashly">
+      <span class="hn" data-split>Amal</span>
+      <span class="hero__amp" aria-hidden="true">&amp;</span>
+      <span class="hn" data-split>Ashly</span>
+    </h1>
+    <span class="gold-line hero__line" aria-hidden="true"></span>
+    <p class="hero__theme">The Promise of Forever</p>
+    <p class="hero__date">2 January 2027</p>
+  </div>
+  <a class="scroll-ind" href="#verse" aria-label="Scroll to the invitation">
+    <span class="scroll-ind__text">Scroll</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+  </a>
+</section>
+
+<!-- 3. VERSE -->
+<section class="verse" id="verse">
+  <div class="verse__bg" data-parallax aria-hidden="true"></div>
+  <div class="wrap narrow center">
+    <blockquote class="verse__quote" data-reveal>“Love never fails.”</blockquote>
+    <p class="verse__ref" data-reveal>— 1 Corinthians 13:8</p>
+    <span class="gold-line" data-line aria-hidden="true"></span>
+    <p class="verse__text" data-reveal>With grateful hearts and the blessings of our families, we joyfully invite you to celebrate the beginning of our forever.</p>
+  </div>
+</section>
+
+<!-- 4. BRIDE & GROOM -->
+<section class="couple paper" id="couple" style="--bgpos:center top">
+  <div class="wrap center">
+    <h2 class="title" data-reveal>Two Hearts, One Promise</h2>
+    <span class="gold-line" data-line aria-hidden="true"></span>
+    <div class="duo">
+      <article class="person" data-reveal>
+        <figure class="portrait"><img src="assets/groom.webp" alt="Amal in a black shirt, black and white portrait" loading="lazy" decoding="async" width="640" height="960"></figure>
+        <h3 class="person__name">Amal</h3>
+        <p class="small">Beloved son of</p>
+        <p class="person__parents">Sebastian Francis<br>&amp; Jolly Sebastian</p>
+        <p class="person__place">Tharayil (H)<br>Chempakappara, Idukki</p>
+      </article>
+      <span class="vline" aria-hidden="true"></span>
+      <article class="person" data-reveal>
+        <figure class="portrait"><img src="assets/bride.webp" alt="Ashly smiling in a black embroidered outfit, black and white portrait" loading="lazy" decoding="async" width="640" height="960"></figure>
+        <h3 class="person__name">Ashly</h3>
+        <p class="small">Beloved daughter of</p>
+        <p class="person__parents">Thankachan P.C<br>&amp; Jancy Thankachan</p>
+        <p class="person__place">Plavuvachathil (H)<br>Kumily, Idukki</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CELEBRATIONS -->
+<div class="events" id="celebrations">
+  <header class="events__head center">
+    <h2 class="title" data-reveal>Our Celebrations</h2>
+    <span class="gold-line" data-line aria-hidden="true"></span>
+    <p class="events__lede" data-reveal>Two days of blessings: 30 December 2026 and 2 January 2027.</p>
+  </header>
+
+  <article class="chapter chapter--engage" aria-labelledby="t-eng">
+    <div class="wrap chapter__in">
+      <div class="chapter__media frame frame--gold">
+        <video data-autovideo src="assets/engagement.mp4" poster="assets/poster-engagement.jpg" muted loop playsinline preload="none" aria-label="Engagement invitation video"></video>
+      </div>
+      <div class="chapter__text">
+        <p class="chapter__day"><b>30</b><span>December 2026</span></p>
+        <h3 id="t-eng" class="chapter__title">Engagement</h3>
+        <p class="chapter__when">Wednesday, 11:45 AM</p>
+        <p class="chapter__desc">With the blessings of Almighty God, we cordially invite you and your family to grace the joyous occasion of the engagement of our beloved daughter Ashly with Amal.</p>
+        <p class="chapter__extra">St. Thomas Forane Church, Kumily.<br>Lunch 12:30 PM onwards, Santhom Auditorium, Kumily.</p>
+        <p class="chapter__extra">Best Compliments From: Ashwin Mathew, Jannet George and Liam Mathew.</p>
+        <a class="btn" href="https://maps.app.goo.gl/YJ7EYtESA4NRPCzp8" target="_blank" rel="noopener noreferrer">Get Directions</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="chapter chapter--wedding chapter--flip" aria-labelledby="t-wed">
+    <div class="wrap chapter__in">
+      <div class="chapter__media frame frame--crimson">
+        <video data-autovideo src="assets/wedding.mp4" poster="assets/poster-wedding.jpg" muted loop playsinline preload="none" aria-label="Wedding invitation video"></video>
+      </div>
+      <div class="chapter__text">
+        <p class="chapter__day"><b>2</b><span>January 2027</span></p>
+        <h3 id="t-wed" class="chapter__title">Wedding</h3>
+        <p class="chapter__when">Saturday, 11:00 AM</p>
+        <p class="chapter__desc">With the blessings of Almighty God, we cordially invite you and your family to grace the joyous occasion of the Wedding of our beloved Son Amal with Ashly.</p>
+        <p class="chapter__extra">St. Peters Church, Chempakappara.<br>Lunch 12:30 PM onwards, St. Peters Auditorium, Chempakappara.</p>
+        <p class="chapter__extra">Best Compliments From: Amala Rose Sebastian.</p>
+        <a class="btn" href="https://maps.app.goo.gl/dh2YNBMTsAUVBxJa9" target="_blank" rel="noopener noreferrer">Get Directions</a>
+      </div>
+    </div>
+  </article>
+</div>
+
+<!-- 6. SAVE THE DATE -->
+<section class="std" id="save-the-date">
+  <div class="std__bg" data-parallax aria-hidden="true"></div>
+  <div class="std__content center">
+    <h2 class="title" data-reveal>Save the Date</h2>
+    <div class="std__date" data-reveal>
+      <span class="std__day">2</span>
+      <span class="std__month">January</span>
+      <span class="std__year">2027</span>
+      <span class="std__wd">Saturday</span>
+    </div>
+    <div id="countdown" class="countdown" role="timer" aria-label="Countdown to the wedding">
+      <div><b id="cd-d">--</b><span>Days</span></div>
+      <div><b id="cd-h">--</b><span>Hours</span></div>
+      <div><b id="cd-m">--</b><span>Minutes</span></div>
+      <div><b id="cd-s">--</b><span>Seconds</span></div>
+    </div>
+    <p id="cd-done" class="small" hidden>Today is the day. God bless!</p>
+    <button id="calBtn" class="btn btn--solid" type="button">Add to Calendar</button>
+  </div>
+</section>
+
+<!-- 7. FAMILIES -->
+<!-- FAMILIES SECTION: commented out because the parents are already shown in "Two Hearts, One Promise". Remove the comment markers to restore it.
+<section class="families paper" id="families">
+  <div class="wrap center">
+    <h2 class="title" data-reveal>With the Blessings of Our Families</h2>
+    <span class="gold-line" data-line aria-hidden="true"></span>
+    <div class="duo">
+      <div class="fam" data-reveal>
+        <h3 class="fam__label">Groom’s Family</h3>
+        <p class="fam__names">Sebastian Francis<br><i>&amp;</i><br>Jolly Sebastian</p>
+        <p class="small">Tharayil (H), Chempakappara, Idukki</p>
+      </div>
+      <span class="vline" aria-hidden="true"></span>
+      <div class="fam" data-reveal>
+        <h3 class="fam__label">Bride’s Family</h3>
+        <p class="fam__names">Thankachan P.C<br><i>&amp;</i><br>Jancy Thankachan</p>
+        <p class="small">Plavuvachathil (H), Kumily, Idukki</p>
+      </div>
+    </div>
+  </div>
+</section>
+-->
+
+<!-- 8. VENUES -->
+<section class="venues paper" id="venues" style="--bgpos:center 60%">
+  <div class="wrap center">
+    <h2 class="title" data-reveal>Venues</h2>
+    <span class="gold-line" data-line aria-hidden="true"></span>
+    <div class="venues__photos" data-reveal>
+      <figure class="vphoto"><img src="assets/engagement photo.png" alt="St. Thomas Forane Church, Kumily" loading="lazy" decoding="async" width="1461" height="1077"></figure>
+      <figure class="vphoto"><img src="assets/wedding photo.png" alt="St. Peters Church, Chempakappara" loading="lazy" decoding="async" width="1536" height="1024"></figure>
+    </div>
+    <div class="venues__grid">
+      <div class="vcard" data-reveal>
+        <h3>Engagement</h3>
+        <p>Wednesday, 30 December 2026<br>11:45 AM<br>St. Thomas Forane Church, Kumily<br>Lunch 12:30 PM onwards, Santhom Auditorium, Kumily</p>
+        <a class="btn" href="https://maps.app.goo.gl/YJ7EYtESA4NRPCzp8" target="_blank" rel="noopener noreferrer">Open in Maps</a>
+      </div>
+      <div class="vcard" data-reveal>
+        <h3>Wedding</h3>
+        <p>Saturday, 2 January 2027<br>11:00 AM<br>St. Peters Church, Chempakappara<br>Lunch 12:30 PM onwards, St. Peters Auditorium, Chempakappara</p>
+        <a class="btn" href="https://maps.app.goo.gl/dh2YNBMTsAUVBxJa9" target="_blank" rel="noopener noreferrer">Open in Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. RSVP (hidden for now - uncomment to restore)
+<section class="rsvp paper" id="rsvp" style="--bgpos:center bottom">
+  <div class="wrap narrow center">
+    <h2 class="title" data-reveal>The Joy of Your Presence</h2>
+    <span class="gold-line" data-line aria-hidden="true"></span>
+    <form id="rsvpForm" class="form" novalidate data-reveal>
+      <div class="field">
+        <label for="guestName">Guest name</label>
+        <input id="guestName" name="guestName" type="text" autocomplete="name" required aria-describedby="err-name">
+        <small class="err" id="err-name" data-err="name"></small>
+      </div>
+      <fieldset class="field">
+        <legend>Will you attend?</legend>
+        <div class="choices">
+          <label><input type="radio" name="attendance" value="Yes"> <span>Joyfully accept</span></label>
+          <label><input type="radio" name="attendance" value="No"> <span>Regretfully decline</span></label>
+        </div>
+        <small class="err" data-err="attendance"></small>
+      </fieldset>
+      <div class="field" id="detailFields">
+        <label for="guestCount">Number of guests</label>
+        <input id="guestCount" name="guestCount" type="number" min="1" max="10" inputmode="numeric" value="1">
+        <small class="err" data-err="guests"></small>
+        <fieldset class="field">
+          <legend>Events attending</legend>
+          <div class="choices choices--col">
+            <label><input type="checkbox" name="events" value="Engagement"> <span>Engagement (30 Dec)</span></label>
+            <label><input type="checkbox" name="events" value="Wedding"> <span>Wedding (2 Jan)</span></label>
+          </div>
+          <small class="err" data-err="events"></small>
+        </fieldset>
+      </div>
+      <div class="field">
+        <label for="wishes">Wishes or message</label>
+        <textarea id="wishes" name="wishes" rows="4" maxlength="600"></textarea>
+      </div>
+      <input type="text" id="hpField" name="hpField" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+      <button id="rsvpBtn" class="btn btn--solid" type="submit">Send RSVP</button>
+      <p id="formStatus" class="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+-->
+
+<!-- 10. FINAL -->
+<section class="final" id="final">
+  <div class="final__bg" data-parallax aria-hidden="true"></div>
+  <div class="final__content center">
+    <p class="final__line" data-reveal>And so, our forever begins…</p>
+    <h2 class="final__names" data-reveal>Amal &amp; Ashly</h2>
+    <p class="final__date" data-reveal>02.01.2027</p>
+    <p class="final__love" data-reveal>With Love &amp; Blessings</p>
+    <div class="final__actions">
+      <button id="shareBtn" class="btn btn--solid" type="button">Share Invitation</button>
+      <a class="btn" href="#top" id="toTop">Back to Top</a>
+      <button id="replayBtn" class="btn" type="button">Replay Opening</button>
+    </div>
+    <p id="shareStatus" class="status" role="status" aria-live="polite"></p>
+  </div>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
