@@ -122,6 +122,14 @@
       tl.from(kids, { opacity: 0, y: 26, duration: 0.9, stagger: 0.11 }, '-=0.9');
     });
 
+    // Moments gallery: staggered reveal as the grid enters view
+    if ($('.mgrid')) {
+      gsap.from('.mgrid .mshot', {
+        opacity: 0, y: 40, scale: 0.96, duration: 1.05, stagger: 0.15, ease: 'power3.out', clearProps: 'transform',
+        scrollTrigger: once('.mgrid', 'top 84%')
+      });
+    }
+
     // Subtle parallax: transform-only, scrubbed, small range, desktop and mobile alike
     $$('[data-parallax]').forEach(el => gsap.fromTo(el, { yPercent: -4 }, { yPercent: 4, ease: 'none', force3D: true, scrollTrigger: { trigger: el.parentElement, start: 'top bottom', end: 'bottom top', scrub: true } }));
     gsap.to('.hero__img', { yPercent: 5, ease: 'none', force3D: true, scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
@@ -265,6 +273,7 @@
     cur = (i + shots.length) % shots.length;
     lbImg.src = shots[cur].dataset.full;
     lbImg.alt = $('img', shots[cur]).alt;
+    if (animate) gsap.fromTo(lbImg, { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.35, ease: 'power2.out' });
   }
   shots.forEach((s, i) => s.addEventListener('click', () => { showShot(i); lb.showModal(); document.documentElement.style.overflow = 'hidden'; }));
   $('.lb-close').addEventListener('click', () => lb.close());
