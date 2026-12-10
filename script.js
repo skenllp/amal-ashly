@@ -11,7 +11,9 @@
     // calendar entries use a provisional 2-hour duration and say so in the description.
     PROVISIONAL_DURATION_MIN: 120,
     EVENTS: [
+      { title: 'Madhuramveppu (Bride): Ashly', start: '2026-12-29T18:00:00+05:30', note: 'Bride’s Madhuramveppu ceremony.', map: 'https://maps.google.com/?q=9.627087,77.158386' },
       { title: 'Engagement: Amal & Ashly', start: '2026-12-30T11:45:00+05:30', note: 'St. Thomas Forane Church, Kumily. Lunch 12:30 PM onwards at Santhom Auditorium, Kumily.', map: 'https://maps.app.goo.gl/YJ7EYtESA4NRPCzp8' },
+      { title: 'Madhuramveppu (Groom): Amal', start: '2026-12-31T18:00:00+05:30', note: 'Groom’s Madhuramveppu ceremony.', map: 'https://maps.google.com/?q=9.843422,77.085365' },
       { title: 'Wedding: Amal & Ashly', start: '2027-01-02T11:00:00+05:30', note: 'St. Peters Church, Chempakappara. Lunch 12:30 PM onwards at St. Peters Auditorium, Chempakappara.', map: 'https://maps.app.goo.gl/dh2YNBMTsAUVBxJa9' }
     ],
     SHARE: { title: 'Amal & Ashly | Wedding Invitation', text: 'You are invited to the engagement of Amal & Ashly on 30 December 2026 and their wedding on 2 January 2027.' }
@@ -114,12 +116,18 @@
 
     // Chapters: each enters differently, same easing family and timing
     $$('.chapter').forEach(ch => {
-      const media = $('.chapter__media', ch), kids = [...$('.chapter__text', ch).children];
+      const media = $('.chapter__media', ch), textEl = $('.chapter__text', ch);
       const tl = gsap.timeline({ defaults: { ease: 'power3.out' }, scrollTrigger: once(ch, 'top 68%') });
-      if (ch.classList.contains('chapter--engage')) tl.from(media, { opacity: 0, y: 70, duration: 1.4 });
-      else if (ch.classList.contains('chapter--chantham')) tl.from(media, { opacity: 0, scale: 0.94, duration: 1.5 });
-      else tl.from(media, { opacity: 0, y: 40, duration: 1.3 });
-      tl.from(kids, { opacity: 0, y: 26, duration: 0.9, stagger: 0.11 }, '-=0.9');
+      if (media && textEl) {
+        const kids = [...textEl.children];
+        if (ch.classList.contains('chapter--engage')) tl.from(media, { opacity: 0, y: 70, duration: 1.4 });
+        else if (ch.classList.contains('chapter--chantham')) tl.from(media, { opacity: 0, scale: 0.94, duration: 1.5 });
+        else tl.from(media, { opacity: 0, y: 40, duration: 1.3 });
+        tl.from(kids, { opacity: 0, y: 26, duration: 0.9, stagger: 0.11 }, '-=0.9');
+      } else {
+        const items = $$('.chapter__title,.madhuram__item', ch);
+        if (items.length) tl.from(items, { opacity: 0, y: 28, duration: 0.95, stagger: 0.14 });
+      }
     });
 
     // Moments gallery: staggered reveal as the grid enters view

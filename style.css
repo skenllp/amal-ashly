@@ -128,6 +128,12 @@ section{position:relative;padding:var(--sp) var(--pad)}
 .frame video{width:100%;height:100%;object-fit:cover;cursor:pointer;transform:scale(1.01)}
 
 .chapter--wedding{padding-bottom:clamp(56px,9vw,112px)}
+.madhuram__grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(28px,6vw,72px);margin-top:clamp(28px,4vw,44px);align-items:start}
+.madhuram__item{padding:12px clamp(16px,3vw,36px);display:flex;flex-direction:column;align-items:center}
+.madhuram__item+.madhuram__item{border-left:1px solid rgba(196,26,79,.22)}
+.madhuram__item .chapter__day{justify-content:center}
+.madhuram__who{font:italic 400 clamp(22px,3vw,28px)/1.25 var(--serif-names);color:var(--c-accent);margin-bottom:6px}
+.madhuram__item .chapter__when{margin-bottom:22px}
 
 /* save the date */
 .std{overflow:hidden;min-height:min(100svh,780px);display:grid;align-items:center;background:#f4e9d6}
@@ -148,6 +154,7 @@ section{position:relative;padding:var(--sp) var(--pad)}
 .vphoto{margin:0;aspect-ratio:4/3;overflow:hidden;border-radius:16px;outline:1px solid rgba(168,143,92,.55);outline-offset:8px;background:#e9dfc8}
 .vphoto img{width:100%;height:100%;object-fit:cover}
 .venues__grid{display:grid;grid-template-columns:repeat(2,1fr);margin-top:clamp(44px,6vw,72px)}
+.venues__grid--sub{margin-top:clamp(28px,4vw,44px);padding-top:clamp(28px,4vw,44px);border-top:1px solid rgba(168,143,92,.3)}
 .vcard{padding:12px clamp(16px,3vw,36px);display:flex;flex-direction:column;align-items:center;gap:12px}
 .vcard+.vcard{border-left:1px solid rgba(168,143,92,.45)}
 .vcard h3{font:400 clamp(21px,2.4vw,27px)/1.25 var(--serif-title)}
@@ -191,6 +198,8 @@ textarea{resize:vertical}
   .chapter__desc{margin-inline:auto}
   .frame{outline-offset:8px;max-width:min(300px,78vw)}
   .venues__grid{grid-template-columns:1fr;gap:18px}
+  .madhuram__grid{grid-template-columns:1fr;gap:28px}
+  .madhuram__item+.madhuram__item{border-left:0;border-top:1px solid rgba(196,26,79,.22);padding-top:32px}
   .vcard+.vcard{border-left:0;border-top:1px solid rgba(168,143,92,.45);padding-top:30px}
   .final__actions .btn{flex:1 1 200px}
 }
