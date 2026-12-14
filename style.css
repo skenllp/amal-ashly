@@ -115,25 +115,25 @@ section{position:relative;padding:var(--sp) var(--pad)}
 .chapter--engage{--c-text:#F4E9D8;--c-muted:#C9BBA3;--c-accent:var(--gold-l);--c-on:#0E0703;--c-title:#FFF6E4;
   --frame-line:rgba(232,206,141,.5);--frame-shadow:0 0 70px rgba(201,159,89,.28),0 28px 60px rgba(0,0,0,.55);
   background:radial-gradient(60% 50% at 30% 45%,rgba(201,159,89,.20),transparent 70%),linear-gradient(#0E0703,#150C06)}
-/* 2. Chanthamcharthal: bright cream, magenta and saffron */
-.chapter--chantham{--c-text:#3B1A2B;--c-muted:#7A5565;--c-accent:var(--magenta);--c-on:#fff;--c-title:#3B1A2B;
-  --frame-line:rgba(196,26,79,.35);--frame-shadow:0 26px 56px rgba(196,26,79,.20),0 6px 18px rgba(233,168,24,.18);
-  background:radial-gradient(55% 45% at 75% 40%,rgba(233,168,24,.16),transparent 70%),linear-gradient(#FFFBF3,#FFF2DC)}
+/* 2. Madhuramveppu: warm ivory, marigold gold and olive */
+.chapter--madhuram{--c-text:#2E2316;--c-muted:#6B5B47;--c-accent:#B06B14;--c-on:#FFFBF2;--c-title:#2B2013;--frame-bg:#FFF9ED;
+  --frame-line:rgba(176,107,20,.38);--frame-shadow:0 26px 56px rgba(176,107,20,.20),0 8px 20px rgba(84,104,54,.12);
+  background:radial-gradient(55% 45% at 75% 40%,rgba(233,168,24,.18),transparent 70%),linear-gradient(#FFFDF7,#F8EDD7)}
 /* 3. Wedding: black and crimson */
 .chapter--wedding{--c-text:#F7E6E8;--c-muted:#D1AAB0;--c-accent:#EBA3AD;--c-on:#14080C;--c-title:#FFF3F4;
   --frame-line:rgba(235,163,173,.5);--frame-shadow:0 0 70px rgba(168,28,52,.38),0 28px 60px rgba(0,0,0,.6);
   background:radial-gradient(60% 50% at 30% 45%,rgba(168,28,52,.28),transparent 70%),linear-gradient(#12060A,#1A0A10)}
 
-.frame{position:relative;overflow:hidden;width:100%;max-width:clamp(250px,34vw,320px);aspect-ratio:9/16;margin-inline:auto;border-radius:22px;background:#111;outline:1px solid var(--frame-line);outline-offset:10px;box-shadow:var(--frame-shadow)}
+.frame{position:relative;overflow:hidden;width:100%;max-width:clamp(250px,34vw,320px);aspect-ratio:9/16;margin-inline:auto;border-radius:22px;background:var(--frame-bg,#111);outline:1px solid var(--frame-line);outline-offset:10px;box-shadow:var(--frame-shadow)}
 .frame video{width:100%;height:100%;object-fit:cover;cursor:pointer;transform:scale(1.01)}
 
 .chapter--wedding{padding-bottom:clamp(56px,9vw,112px)}
-.madhuram__grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(28px,6vw,72px);margin-top:clamp(28px,4vw,44px);align-items:start}
-.madhuram__item{padding:12px clamp(16px,3vw,36px);display:flex;flex-direction:column;align-items:center}
-.madhuram__item+.madhuram__item{border-left:1px solid rgba(196,26,79,.22)}
-.madhuram__item .chapter__day{justify-content:center}
-.madhuram__who{font:italic 400 clamp(22px,3vw,28px)/1.25 var(--serif-names);color:var(--c-accent);margin-bottom:6px}
-.madhuram__item .chapter__when{margin-bottom:22px}
+.chapter--madhuram .chapter__day{flex-wrap:wrap}
+.chapter--madhuram .chapter__day b{font-size:clamp(46px,8vw,78px)}
+.madhuram__cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px;margin-top:24px}
+.madhuram__card{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding-top:16px;border-top:1px solid rgba(176,107,20,.28)}
+.madhuram__who{margin:0;font:italic 500 clamp(20px,2.6vw,25px)/1.2 var(--serif-names);color:var(--c-accent)}
+.madhuram__time{margin:0 0 8px;font:400 .95rem/1.45 var(--sans);color:var(--c-muted)}
 
 /* save the date */
 .std{overflow:hidden;min-height:min(100svh,780px);display:grid;align-items:center;background:#f4e9d6}
@@ -198,8 +198,8 @@ textarea{resize:vertical}
   .chapter__desc{margin-inline:auto}
   .frame{outline-offset:8px;max-width:min(300px,78vw)}
   .venues__grid{grid-template-columns:1fr;gap:18px}
-  .madhuram__grid{grid-template-columns:1fr;gap:28px}
-  .madhuram__item+.madhuram__item{border-left:0;border-top:1px solid rgba(196,26,79,.22);padding-top:32px}
+  .madhuram__cards{grid-template-columns:1fr;gap:20px;max-width:300px;margin-inline:auto}
+  .madhuram__card{align-items:center}
   .vcard+.vcard{border-left:0;border-top:1px solid rgba(168,143,92,.45);padding-top:30px}
   .final__actions .btn{flex:1 1 200px}
 }

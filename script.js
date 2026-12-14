@@ -121,7 +121,7 @@
       if (media && textEl) {
         const kids = [...textEl.children];
         if (ch.classList.contains('chapter--engage')) tl.from(media, { opacity: 0, y: 70, duration: 1.4 });
-        else if (ch.classList.contains('chapter--chantham')) tl.from(media, { opacity: 0, scale: 0.94, duration: 1.5 });
+        else if (ch.classList.contains('chapter--madhuram')) tl.from(media, { opacity: 0, scale: 0.94, duration: 1.5 });
         else tl.from(media, { opacity: 0, y: 40, duration: 1.3 });
         tl.from(kids, { opacity: 0, y: 26, duration: 0.9, stagger: 0.11 }, '-=0.9');
       } else {
